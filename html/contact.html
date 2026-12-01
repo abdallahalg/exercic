@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Actualités - L'intelligence artificielle</title>
+    <link rel="icon" href="images/OIP.webp" type="images/x-icon">
+    <link rel="stylesheet" href="css/stayl.css" type="text/css">
+</head>
+
+<body id="accueil">
+    <header id="header">
+        <a href="../exercice.html">
+            <img src="images/OIP.webp" alt="Logo de Science Actualités">
+        </a>
+
+        <p>Science Actualités</p>
+
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="../html/exercice.html">Accueil</a></li>
+                <li><a href="../html/technologies">Technologies</a></li>
+                <li><a href="../html/sciences">Sciences</a></li>
+                <li><a href="../html/actualites">Actualités</a></li>
+                <li><a href="../html/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="contact" class="contact">
+            <h2>Contact</h2>
+
+            <form action="../html/contact.html" method="post">
+                <fieldset>
+                    <legend>vos informations</legend>
+
+                    <input type="hidden" name="article_id" value="article-intelligence-artificielle">
+
+                    <p>
+                        <label for="nom">Votre nom :</label>
+                        <input type="text" id="nom" name="nom" required pattern="[A-Za-zÀ-ÿ ]{3,30}" minlength="3"
+                            maxlength="30" autocomplete="name">
+                    </p>
+                    <p>
+                        <label for="prenom">Votre prénom :</label>
+                        <input type="text" id="prenom" name="prenom" required pattern="[A-Za-zÀ-ÿ ]{3,30}" minlength="3"
+                            maxlength="30" autocomplete="given-name">
+                    </p>
+                    <p>
+                        <label for="age">Votre âge :</label>
+                        <input type="number" id="age" name="age" required min="1" max="120">
+                    </p>
+                    <p>
+                        <label for="sexe">Votre sexe :</label>
+                        <select id="sexe" name="sexe" required>
+                            <option value="">Sélectionnez</option>
+                            <option value="homme">Homme</option>
+                            <option value="femme">Femme</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="pays">Votre pays :</label>
+                        <input type="text" id="pays" name="pays" required pattern="[A-Za-zÀ-ÿ ]{2,50}" minlength="2"
+                            maxlength="50" autocomplete="country">
+                    </p>
+                    <p>
+                        <label for="ville">Votre ville :</label>
+                        <input type="text" id="ville" name="ville" required pattern="[A-Za-zÀ-ÿ ]{2,50}" minlength="2"
+                            maxlength="50" autocomplete="address-level2">
+                    </p>
+                    <p>
+                        <label for="code-postal">Votre code postal :</label>
+                        <input type="text" id="code-postal" name="code-postal" required pattern="[0-9]{4,10}"
+                            minlength="4" maxlength="10" autocomplete="postal-code">
+                    </p>
+                    <p>
+                        <label for="telephone">Votre numéro de téléphone :</label>
+                        <input type="tel" id="telephone" name="telephone" required pattern="[0-9]{10,15}" minlength="10"
+                            maxlength="15" autocomplete="tel">
+                    </p>
+                    <p>
+                        <label for="profession">Votre profession :</label>
+                        <input type="text" id="profession" name="profession" required pattern="[A-Za-zÀ-ÿ ]{2,50}"
+                            minlength="2" maxlength="50">
+                    </p>
+                    <p>
+                        <label for="date">Votre date de naissance :</label>
+                        <input type="date" id="date" name="date" required>
+                    </p>
+                    <p>
+                        <label for="site-web">Votre site web :</label>
+                        <input type="url" id="site-web" name="site-web" required pattern="https?://.+" minlength="5"
+                            maxlength="100">
+                    </p>
+
+                    <p>
+                        <label for="email">Votre adresse e-mail :</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                    </p>
+
+                    <p>
+                        <label for="message">Votre commentaire :</label>
+                        <textarea id="message" name="message" rows="5" minlength="10" maxlength="500"
+                            required></textarea>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Recevoir des alertes scientifiques</legend>
+
+                    <input type="radio" id="alerte-oui" name="alerte" value="oui" required>
+                    <label for="alerte-oui">Oui</label>
+
+                    <input type="radio" id="alerte-non" name="alerte" value="non">
+                    <label for="alerte-non">Non</label>
+                </fieldset>
+
+                <button type="submit">Envoyer le commentaire</button>
+                <button type="reset">Effacer</button>
+            </form>
+        </section>
+
+        </article>
+
+
+        <aside class="related-aside">
+            <h2><strong>Articles en relation</strong></h2>
+            <ul>
+                <li><a href="../html/exercice.html#article">Les nouvelles technologies</a></li>
+                <li><a href="../html/exercice.html#statistiques">La technologie dans la médecine</a></li>
+                <li><a href="../html/exercice.html#article">L'avenir de la robotique</a></li>
+                <li><a href="../html/exercice.html#article">Les sciences numériques</a></li>
+            </ul>
+
+            <h2><em>Note</em></h2>
+            <p>
+                L'intelligence artificielle est un domaine en évolution.
+                Les informations doivent être vérifiées auprès de sources fiables.
+            </p>
+        </aside>
+
+    </main>
+
+    <footer id="contact" class="footer">
+        <p>Science Actualités - L'information scientifique accessible à tous.</p>
+        <p>© 2026 Science Actualités. Tous droits réservés.</p>
+        <address>
+            <strong>Contact :</strong>
+            <a href="mailto:abdallah.akbi.alg@gmail.com
+">
+               abdallah.akbi.alg@gmail.com
+            </a>
+        </address>
+    </footer>
+
+</body>
+
+</html>
